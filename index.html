@@ -1,0 +1,119 @@
+<!-- ========================= -->
+<!-- NÃO ALTERE ESTA PARTE-->
+ <!-- ELEMENTOS DE IDENTIFICAÇÃO E CONFIGURAÇÃO DA PAGINA-->
+<!-- ========================= -->
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AGRINHO 2026</title>
+    <link rel="stylesheet" href="style.css"> 
+    <link href="https://fonts.googleapis.com/css2?family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&family=Oswald:wght@200..700&display=swap" rel="stylesheet">
+</head>
+
+<!-- ========================= -->
+<!-- ALTERE APENAS ESTA PARTE -->
+<!-- ========================= -->
+<body>
+    <header>
+        <h1>AgroTec: Sustentabilidade e Agro</h1>
+        <h3><i>Por Iago Carvalho e Vittor Gustavo</i></h3>
+    </header>
+
+    <section>
+        <p>A terra não é uma herança de nossos pais, mas um empréstimo de nossos filhos. Esse antigo provérbio nunca foi tão urgente. Diante dos desafios climáticos globais, o agronegócio vive sua maior metamorfose histórica. A antiga ideia de que produzir alimentos exige o esgotamento da natureza ficou no passado. Hoje, o verdadeiro progresso nasce da harmonia entre a tecnologia, a produtividade e a conservação ambiental.</p>
+        
+        <h3><i>Foco em Legado e Futuro</i></h3>
+
+        <!-- TROQUE PELAS SUAS IMAGENS -->
+        <div class="galeria-imagens">
+            <figure style="margin: 0;">
+                <img src="https://i0.wp.com/cmpbrasil.org/wp-content/uploads/2024/08/agro.webp?fit=600%2C400&ssl=1" alt="Maquinário trabalhando em lavoura">
+            </figure>
+
+            <figure style="margin: 0;">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT6C4__-rTu429FDG2peYiMZGlVFQE_e3V37_F33PDL3D1Dxz0XTV8x0PM&s=10" alt="uma planta e esquemas de Sustentabilidade">I
+            </figure>
+        </div>
+    </section>
+
+    <section>
+        <h2>O Futuro Brota do Cuidado: A Nova Era do Agronegócio Sustentável</h2>
+
+        <p>
+            Sustentabilidade no campo não é um conceito abstrato ou uma jogada de marketing. É uma ciência de precisão e um compromisso ético. Trata-se de entender que o solo é um organismo vivo, que a água é um recurso finito e que a biodiversidade é a maior aliada da produtividade. Quando protegemos os ecossistemas, garantimos a segurança alimentar do planeta e a longevidade do próprio negócio.
+        </p>
+
+        <p>
+            Os Pilares da Produção Consciente
+            
+            Regeneração do Solo: Práticas que devolvem a vida e os nutrientes à terra.
+            
+            Manejo Inteligente da Água: Tecnologias de irrigação que evitam o desperdício.
+            
+            Carbono Neutro: Redução e compensação das emissões de gases estufa no campo.
+            
+            Tecnologia Verde: Uso de bioinsumos e drones para reduzir defensivos químicos.
+        </p>
+
+        <h3><i>Sustentabilidade não é sobre salvar o planeta, é sobre garantir a nossa própria permanência nele.</i></h3>
+    </section>
+
+   <!-- TROQUE PELAS SUAS IMAGENS -->
+    <section>
+        <div class="galeria-imagens">
+            <figure style="margin: 0;">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ-tQSTh4_oI6W8-ZfB1d5Xf_EeaptLBnEURFreCzYR5ZRaBbemRf0sCc60&s=10" alt="Dono da colheita andando sobre a lavoura">
+            </figure>
+
+            <figure style="margin: 0;">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT9aw3XQueoBJDnZYQmYX1sNJ-qeTdC0la6_gcnj5YodA&s=10" alt="placas solares em meio ao campo">
+            </figure> 
+        </div>
+    </section>
+
+    <section>
+        <h2>Ainstein</h2>
+        <p>
+            Calcula dados sobre Sustentabilidade do Agronegócio
+        </p>
+    </section>
+
+<!-- ========================= -->
+<!-- NÃO ALTERE A PARTIR DAQUI -->
+<!-- ========================= -->
+
+    <section class="calculadora">
+        <label>Você recicla seu lixo?</label>
+        <select id="reciclagem">
+            <option value="20">Sempre</option>
+            <option value="10">Às vezes</option>
+            <option value="0">Nunca</option>
+        </select>
+
+        <label>Você economiza água?</label>
+        <select id="agua">
+            <option value="20">Sempre</option>
+            <option value="10">Às vezes</option>
+            <option value="0">Nunca</option>
+        </select>
+
+        <label>Você economiza energia?</label>
+        <select id="energia">
+            <option value="20">Sempre</option>
+            <option value="10">Às vezes</option>
+            <option value="0">Nunca</option>
+        </select>
+
+        <button onclick="calcular()">
+            Calcular
+        </button>
+
+        <div id="resultado"></div>
+    </section>
+
+    <script src="script.js"></script>
+</body>
+</html>
